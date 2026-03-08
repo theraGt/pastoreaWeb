@@ -1,0 +1,35 @@
+/* CSS Variables (:root) */
+:root {
+    /* Dark base - from ChurchConnect */
+    --bg-deep: #0a0f1e;
+    --bg-primary: #0f172a;
+    --bg-surface: #1a2540;
+    --bg-raised: #1e2f50;
+
+    /* Gold - from Edifica (primary brand) */
+    --gold: #C9933A;
+    --gold-light: #E8B96A;
+    --gold-pale: rgba(201, 147, 58, 0.12);
+    --gold-glow: rgba(201, 147, 58, 0.25);
+
+    /* Emerald - from ChurchConnect (action/success) */
+    --emerald: #10b981;
+    --emerald-dark: #059669;
+    --emerald-pale: rgba(16, 185, 129, 0.12);
+    --emerald-glow: rgba(16, 185, 129, 0.25);
+
+    /* Blue - from ChurchConnect (info/secondary) */
+    --blue: #3b82f6;
+    --blue-pale: rgba(59, 130, 246, 0.12);
+    --blue-glow: rgba(59, 130, 246, 0.2);
+
+    /* Text */
+    --text-white: #f1f5f9;
+    --text-mid: #94a3b8;
+    --text-dim: #64748b;
+
+    /* Semantic */
+    --danger: #E05C5C;
+    --warning: #E8A040;
+    --neon-green: #39FF14;
+}
